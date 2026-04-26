@@ -1,2 +1,11 @@
-# aws-security-lab
-Learning AWS &amp; Cloud Security step by step
+# AWS Security Lab
+
+Learning AWS & Cloud Security step by step.
+
+## Goals
+- Understand AWS basics
+- Learn cloud security concepts
+- Build hands-on projects
+
+## Progress
+- Day 1: Repository created
